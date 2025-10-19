@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MM2 Trade Extension Options</title>
+    <link rel="stylesheet" href="../styles/panel.css">
+</head>
+<body>
+    <div class="options-container">
+        <h1>MM2 Trade Extension Options</h1>
+        <form id="options-form">
+            <label for="webhook-url">Discord Webhook URL:</label>
+            <input type="url" id="webhook-url" name="webhook-url" required>
+
+            <label for="min-price">Minimum Price to Sell:</label>
+            <input type="number" id="min-price" name="min-price" required>
+
+            <button type="submit">Save Options</button>
+        </form>
+        <div id="status-message"></div>
+    </div>
+    <script src="options.js"></script>
+</body>
+</html>

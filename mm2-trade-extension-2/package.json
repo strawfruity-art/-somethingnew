@@ -1,0 +1,28 @@
+{
+  "name": "mm2-trade-extension",
+  "version": "1.0.0",
+  "description": "A Chrome extension for automating trading features on the StarPets MM2 website.",
+  "main": "src/background/background.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "lint": "eslint . --ext .ts",
+    "test": "jest"
+  },
+  "keywords": [
+    "chrome",
+    "extension",
+    "trading",
+    "automation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^0.21.1"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "eslint": "^7.0.0",
+    "jest": "^26.0.0"
+  }
+}

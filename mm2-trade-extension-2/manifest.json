@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "MM2 Trade Extension",
+  "version": "1.0.0",
+  "description": "Automates trading features for the MM2 game on StarPets.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "src/background/background.ts"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://starpets.pw/mm2/*"],
+      "js": ["src/content/content_script.ts"]
+    }
+  ],
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "options_page": "src/options/options.html",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
